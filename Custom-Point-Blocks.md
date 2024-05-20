@@ -5,8 +5,8 @@ Make a static field in your plugin startup class to hold the id of your point bl
 ```csharp
 public static int jetpackPickupPointBlockId;
 ```
-Then, somewhere in the awake function call this function:
-CreateCustomPoint(name, width, color, alwaysAward)
+Then, somewhere in the awake function call this function:<br/>
+`CreateCustomPoint(name, width, color, alwaysAward)`
 
 | variable    | type   | description                                                                             |
 |-------------|--------|-----------------------------------------------------------------------------------------|
@@ -27,8 +27,8 @@ jetpackPickupPointBlockId = LTKLib.LTKLibMod.CreateCustomPoint(name, width, colo
 ```
 
 ### 2) giving the player your custom point block
-to give the player points, call this function:
-GiveCustomPoint(id, characterNetworkNumber)
+to give the player points, call this function:<br/>
+`GiveCustomPoint(id, characterNetworkNumber)`
 
 | variable               | type | description                                                        |
 |------------------------|------|--------------------------------------------------------------------|
